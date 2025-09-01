@@ -97,6 +97,7 @@ const styles = StyleSheet.create({
     marginHorizontal: 5,
   },
   historyList: {
+    flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
     paddingBottom: 30,
